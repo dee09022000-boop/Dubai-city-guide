@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Explore Dubai's iconic attractions with the Dubai City Guide. Discover landmarks, shopping, waterfronts and more.">
+  <meta name="theme-color" content="#071b36">
+  <meta property="og:title" content="Dubai City Guide">
+  <meta property="og:description" content="Discover the best of Dubai.">
+  <title>Dubai City Guide | Discover Dubai</title>
+  <link rel="stylesheet" href="css/style.css">
+  <script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html" aria-label="Dubai City Guide home">
+      <span class="brand-mark" aria-hidden="true">✦</span>
+      <span><strong>DUBAI</strong><small>CITY GUIDE</small></span>
+    </a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation">
+      <a class="active" href="index.html">Home</a>
+      <a href="attractions.html">Attractions</a>
+      <a href="favourites.html">Favourites <span class="nav-count" id="favourite-count">0</span></a>
+      <a href="about.html">About</a>
+      <a href="contact.html">Contact</a>
+    </nav>
+    <span class="header-script">Discover Dubai</span>
+  </header>
+
+  <main id="main">
+    <section class="hero">
+      <div class="hero-shade"></div>
+      <div class="hero-content">
+        <p class="eyebrow">WELCOME TO</p>
+        <h1>DUBAI</h1>
+        <p class="hero-subtitle">A city of innovation, luxury and unforgettable experiences.</p>
+        <a class="button button-gold" href="attractions.html">Explore Dubai <span aria-hidden="true">→</span></a>
+      </div>
+      <aside class="hero-note">
+        <span class="note-icon" aria-hidden="true">♧</span>
+        <strong>Your ultimate<br>Dubai travel guide</strong>
+        <p>Discover top attractions, plan your visit and experience the best of Dubai.</p>
+      </aside>
+    </section>
+
+    <section class="search-wrap" aria-label="Find attractions">
+      <form class="search-bar" id="home-search">
+        <label class="sr-only" for="home-search-input">Search attractions</label>
+        <input id="home-search-input" type="search" placeholder="Search attractions..." autocomplete="off">
+        <label class="sr-only" for="home-category">Filter by category</label>
+        <select id="home-category">
+          <option value="all">All categories</option>
+          <option value="landmark">Landmarks</option>
+          <option value="shopping">Shopping</option>
+          <option value="island">Islands</option>
+          <option value="waterfront">Waterfront</option>
+          <option value="entertainment">Entertainment</option>
+        </select>
+        <button class="button button-gold" type="submit">⌕ <span>Search</span></button>
+      </form>
+    </section>
+
+    <section class="section container">
+      <div class="section-heading">
+        <span></span><h2>Top Attractions</h2><span></span>
+      </div>
+      <div class="attraction-grid" id="featured-grid">
+        <article class="attraction-card">
+          <img src="images/burj-khalifa.jpg" alt="Burj Khalifa rising above the Dubai skyline">
+          <div class="card-body"><span class="tag">Landmark</span><h3>Burj Khalifa</h3><p>The world's tallest building, with breathtaking city views.</p><a class="text-link" href="attractions.html#burj-khalifa">Learn more →</a></div>
+        </article>
+        <article class="attraction-card">
+          <img src="images/dubai-mall.jpg" alt="Dubai Mall and its surrounding modern buildings">
+          <div class="card-body"><span class="tag">Shopping</span><h3>Dubai Mall</h3><p>A world-class shopping and entertainment destination.</p><a class="text-link" href="attractions.html#dubai-mall">Learn more →</a></div>
+        </article>
+        <article class="attraction-card">
+          <img src="images/palm-jumeirah.jpg" alt="Aerial view of the palm-shaped Palm Jumeirah island">
+          <div class="card-body"><span class="tag">Island</span><h3>Palm Jumeirah</h3><p>An iconic man-made island with resorts and sea views.</p><a class="text-link" href="attractions.html#palm-jumeirah">Learn more →</a></div>
+        </article>
+        <article class="attraction-card">
+          <img src="images/burj-al-arab.jpg" alt="The sail-shaped Burj Al Arab hotel beside the sea">
+          <div class="card-body"><span class="tag">Landmark</span><h3>Burj Al Arab</h3><p>One of the world's most recognisable luxury hotels.</p><a class="text-link" href="attractions.html#burj-al-arab">Learn more →</a></div>
+        </article>
+        <article class="attraction-card">
+          <img src="images/dubai-fountain.jpg" alt="Illuminated water jets at the Dubai Fountain">
+          <div class="card-body"><span class="tag">Entertainment</span><h3>Dubai Fountain</h3><p>A spectacular choreographed water show in Downtown Dubai.</p><a class="text-link" href="attractions.html#dubai-fountain">Learn more →</a></div>
+        </article>
+        <article class="attraction-card">
+          <img src="images/dubai-marina.jpg" alt="Dubai Marina skyline and waterfront yachts">
+          <div class="card-body"><span class="tag">Waterfront</span><h3>Dubai Marina</h3><p>A lively waterfront district with dining, walks and cruises.</p><a class="text-link" href="attractions.html#dubai-marina">Learn more →</a></div>
+        </article>
+      </div>
+    </section>
+
+    <section class="about-strip container">
+      <div class="about-photo" role="img" aria-label="Dubai's impressive waterfront architecture"></div>
+      <div class="about-copy"><p class="eyebrow dark">THE CITY OF POSSIBILITIES</p><h2>About Dubai</h2><p>Dubai is a dynamic city in the United Arab Emirates, known for its striking skyline, ambitious architecture, beautiful coastline and rich cultural heritage. It brings together modern experiences and traditions from the region.</p><a class="button button-dark" href="about.html">Discover the city →</a></div>
+      <aside class="quick-facts"><h3>Quick Facts</h3><p>⌖ <span>Location: United Arab Emirates</span></p><p>☀ <span>Best time to visit: November–March</span></p><p>د.إ <span>Currency: UAE dirham (AED)</span></p><p>✦ <span>Languages: Arabic and English</span></p></aside>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <a class="brand footer-brand" href="index.html"><span class="brand-mark">✦</span><span><strong>DUBAI</strong><small>CITY GUIDE</small></span></a>
+    <nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="attractions.html">Attractions</a><a href="favourites.html">Favourites</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav>
+    <p>© <span id="year"></span> Dubai City Guide. For visitor inspiration.</p>
+  </footer>
+</body>
+</html>

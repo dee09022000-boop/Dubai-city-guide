@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8"><meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Browse six popular Dubai tourist attractions. Search and filter places to visit.">
+  <title>Attractions | Dubai City Guide</title><link rel="stylesheet" href="css/style.css"><script src="js/script.js" defer></script>
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+  <header class="site-header">
+    <a class="brand" href="index.html"><span class="brand-mark">✦</span><span><strong>DUBAI</strong><small>CITY GUIDE</small></span></a>
+    <button class="menu-toggle" id="menu-toggle" aria-expanded="false" aria-controls="main-nav" aria-label="Open navigation">☰</button>
+    <nav class="main-nav" id="main-nav" aria-label="Main navigation"><a href="index.html">Home</a><a class="active" href="attractions.html">Attractions</a><a href="favourites.html">Favourites <span class="nav-count" id="favourite-count">0</span></a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><span class="header-script">Discover Dubai</span>
+  </header>
+  <main id="main">
+    <section class="page-banner"><p class="eyebrow">MAKE YOUR OWN DISCOVERIES</p><h1>Dubai Attractions</h1><p>Six unforgettable places to add to your Dubai itinerary.</p></section>
+    <section class="container section">
+      <div class="filter-panel">
+        <label class="sr-only" for="attraction-search">Search by attraction or keyword</label><input id="attraction-search" type="search" placeholder="Search by name or keyword...">
+        <label class="sr-only" for="category-filter">Filter attractions by category</label><select id="category-filter"><option value="all">All categories</option><option value="landmark">Landmarks</option><option value="shopping">Shopping</option><option value="island">Islands</option><option value="waterfront">Waterfront</option><option value="entertainment">Entertainment</option></select>
+        <p id="results-count" aria-live="polite">Showing 6 attractions</p>
+      </div>
+      <div class="attraction-grid" id="attractions-grid">
+        <article class="attraction-card" id="burj-khalifa" data-category="landmark" data-search="burj khalifa tallest building observation deck downtown skyline">
+          <img src="images/burj-khalifa.jpg" alt="Burj Khalifa above the Dubai skyline">
+          <div class="card-body"><span class="tag">Landmark · Downtown Dubai</span><h2>Burj Khalifa</h2><p>Standing 828 metres tall, the Burj Khalifa opened in 2010 and is the world’s tallest building. Its striking design dominates the Downtown Dubai skyline. Observation decks offer panoramic views of the city, desert and Arabian Gulf.</p><div class="card-actions"><button class="button button-dark details-button" data-detail="burj-khalifa">View details</button><button class="save-button" data-favourite="burj-khalifa" aria-label="Add Burj Khalifa to favourites" aria-pressed="false">♡ Save</button></div></div>
+        </article>
+        <article class="attraction-card" id="dubai-mall" data-category="shopping" data-search="dubai mall shopping dining aquarium entertainment downtown">
+          <img src="images/dubai-mall.jpg" alt="Dubai Mall shopping and entertainment complex">
+          <div class="card-body"><span class="tag">Shopping · Downtown Dubai</span><h2>Dubai Mall</h2><p>Opened in 2008, Dubai Mall is one of the world’s largest shopping and entertainment destinations. It offers international shops, restaurants, an indoor ice rink and the Dubai Aquarium &amp; Underwater Zoo. It is located beside the Burj Khalifa.</p><div class="card-actions"><button class="button button-dark details-button" data-detail="dubai-mall">View details</button><button class="save-button" data-favourite="dubai-mall" aria-label="Add Dubai Mall to favourites" aria-pressed="false">♡ Save</button></div></div>
+        </article>
+        <article class="attraction-card" id="palm-jumeirah" data-category="island" data-search="palm jumeirah island resorts beach aerial view monorail">
+          <img src="images/palm-jumeirah.jpg" alt="Palm Jumeirah's distinctive palm-shaped island">
+          <div class="card-body"><span class="tag">Island · Jumeirah</span><h2>Palm Jumeirah</h2><p>Palm Jumeirah is an artificial island shaped like a palm tree, with a trunk, fronds and a crescent-shaped breakwater. It is a remarkable example of coastal engineering and is home to luxury resorts, including Atlantis, The Palm, as well as beaches and restaurants.</p><div class="card-actions"><button class="button button-dark details-button" data-detail="palm-jumeirah">View details</button><button class="save-button" data-favourite="palm-jumeirah" aria-label="Add Palm Jumeirah to favourites" aria-pressed="false">♡ Save</button></div></div>
+        </article>
+        <article class="attraction-card" id="burj-al-arab" data-category="landmark" data-search="burj al arab sail hotel luxury jumeirah beach architecture">
+          <img src="images/burj-al-arab.jpg" alt="Sail-shaped Burj Al Arab hotel">
+          <div class="card-body"><span class="tag">Landmark · Jumeirah</span><h2>Burj Al Arab</h2><p>Opened in 1999, the Burj Al Arab is a luxury hotel built on an artificial island off the Jumeirah coast. Its distinctive sail-shaped architecture reflects Dubai’s maritime heritage and has become an internationally recognised symbol of the city.</p><div class="card-actions"><button class="button button-dark details-button" data-detail="burj-al-arab">View details</button><button class="save-button" data-favourite="burj-al-arab" aria-label="Add Burj Al Arab to favourites" aria-pressed="false">♡ Save</button></div></div>
+        </article>
+        <article class="attraction-card" id="dubai-fountain" data-category="entertainment" data-search="dubai fountain water show music lights downtown burj khalifa">
+          <img src="images/dubai-fountain.jpg" alt="Water jets dancing at the Dubai Fountain">
+          <div class="card-body"><span class="tag">Entertainment · Downtown Dubai</span><h2>Dubai Fountain</h2><p>The Dubai Fountain is a choreographed water attraction on Burj Lake beside Dubai Mall and the Burj Khalifa. Its powerful water jets, music and lighting create dramatic performances. The fountain first opened in 2009 and is a popular part of the Downtown Dubai experience.</p><div class="card-actions"><button class="button button-dark details-button" data-detail="dubai-fountain">View details</button><button class="save-button" data-favourite="dubai-fountain" aria-label="Add Dubai Fountain to favourites" aria-pressed="false">♡ Save</button></div></div>
+        </article>
+        <article class="attraction-card" id="dubai-marina" data-category="waterfront" data-search="dubai marina waterfront yachts restaurants walk skyline cruise">
+          <img src="images/dubai-marina.jpg" alt="Dubai Marina waterfront with yachts and skyscrapers">
+          <div class="card-body"><span class="tag">Waterfront · Dubai Marina</span><h2>Dubai Marina</h2><p>Dubai Marina is a modern waterfront district built around an artificial canal and marina. It is surrounded by high-rise apartments, hotels, restaurants and yachts. The pedestrian promenade offers a relaxing way to experience the city’s contemporary architecture and waterfront lifestyle.</p><div class="card-actions"><button class="button button-dark details-button" data-detail="dubai-marina">View details</button><button class="save-button" data-favourite="dubai-marina" aria-label="Add Dubai Marina to favourites" aria-pressed="false">♡ Save</button></div></div>
+        </article>
+      </div>
+      <p class="empty-state" id="no-results" hidden>No attractions match your search. Try another keyword or category.</p>
+    </section>
+  </main>
+  <dialog class="detail-dialog" id="detail-dialog" aria-labelledby="dialog-title">
+    <button class="dialog-close" id="dialog-close" aria-label="Close details">×</button><img id="dialog-image" src="" alt=""><div class="dialog-content"><span class="tag" id="dialog-category"></span><h2 id="dialog-title"></h2><p id="dialog-description"></p><h3>Things to do</h3><p id="dialog-activities"></p><h3>Visitor tip</h3><p id="dialog-tip"></p><p id="dialog-location" class="muted"></p><button class="button button-dark" id="dialog-save">♡ Add to favourites</button></div>
+  </dialog>
+  <footer class="site-footer"><a class="brand footer-brand" href="index.html"><span class="brand-mark">✦</span><span><strong>DUBAI</strong><small>CITY GUIDE</small></span></a><nav aria-label="Footer navigation"><a href="index.html">Home</a><a href="attractions.html">Attractions</a><a href="favourites.html">Favourites</a><a href="about.html">About</a><a href="contact.html">Contact</a></nav><p>© <span id="year"></span> Dubai City Guide. For visitor inspiration.</p></footer>
+</body>
+</html>
